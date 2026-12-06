@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hifza, a very important question 💍</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#fff7fb;--mute:#ead3ec;--gold:#ffd98a;--edge:rgba(255,217,138,.35);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--edge:rgba(255,217,138,.3)}}
+:root[data-theme="dark"]{--edge:rgba(255,217,138,.3)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#120a34}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);display:flex;align-items:center;justify-content:center;min-height:100vh;padding:18px;overflow-x:hidden}
+.scene{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#07061f 0%,#1d1450 28%,#5a2d86 52%,#c0599b 75%,#ff9d7e 100%)}
+.glow{position:absolute;left:0;right:0;bottom:0;height:62%;background:radial-gradient(ellipse at 50% 100%,rgba(255,176,110,.6),rgba(255,110,160,.25) 42%,transparent 72%)}
+.st{position:absolute;border-radius:50%;background:#fff}
+.st.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.2}}
+.cm{position:absolute;top:10%;left:78%;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 14px 5px rgba(255,205,235,.8);opacity:0;animation:cm 13s linear infinite;will-change:transform,opacity}
+.cm.b{top:16%;left:92%;width:4px;height:4px;animation-delay:.8s}
+.cm::after{content:"";position:absolute;left:3px;top:1px;width:230px;height:3px;border-radius:3px;background:linear-gradient(90deg,rgba(255,225,242,.95),transparent);transform-origin:left center;transform:rotate(-20deg)}
+.cm.b::after{width:150px;height:2px}
+@keyframes cm{0%{transform:translate3d(0,0,0);opacity:0}10%{opacity:1}70%{opacity:1}100%{transform:translate3d(-125vw,52vh,0);opacity:0}}
+.land{position:absolute;left:0;bottom:0;width:100%;height:34vh;display:block}
+.card{position:relative;z-index:1;max-width:440px;width:100%;text-align:center;padding:34px 22px 28px;border-radius:28px;background:linear-gradient(160deg,rgba(46,28,98,.7),rgba(22,10,56,.72));border:1px solid var(--edge);box-shadow:0 24px 60px rgba(5,0,30,.55),inset 0 1px 0 rgba(255,255,255,.2)}
+.card::before{content:"";position:absolute;left:14%;right:14%;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card.shake{animation:shake .45s}
+@keyframes shake{20%{transform:translateX(-10px)}40%{transform:translateX(10px)}60%{transform:translateX(-7px)}80%{transform:translateX(7px)}}
+.sec{animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}}
+.emo{font-size:64px;display:inline-block;animation:bob 2.2s ease-in-out infinite;will-change:transform}
+@keyframes bob{50%{transform:translateY(-9px) rotate(5deg)}}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;margin:10px 0 6px;line-height:1.1;font-weight:700;background:linear-gradient(90deg,#fff,var(--gold),#ffb3d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:38px}h2{font-size:34px}
+p{color:var(--mute);margin:8px 0 20px;line-height:1.6;font-size:15px}
+#msg{min-height:50px}
+button{font-family:inherit;border:0;border-radius:999px;font-weight:600;cursor:pointer;color:#fff;padding:13px 30px;font-size:17px;-webkit-tap-highlight-color:transparent}
+.go,#yes{background:linear-gradient(135deg,#ff4f93,#ff7a4d);box-shadow:0 8px 22px rgba(255,79,147,.45),inset 0 1px 0 rgba(255,255,255,.4)}
+.go:active{transform:scale(.96)}
+#yes{position:relative;will-change:transform;transition:transform .25s ease}
+#yes::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #ffa3c8;animation:ring 1.7s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(1.4);opacity:0}}
+#no{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3)}
+#no.run{position:fixed;z-index:5}
+.btns{display:flex;gap:14px;justify-content:center;align-items:center;min-height:130px;flex-wrap:wrap}
+.hide{display:none!important}
+.bar{height:12px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden;margin:18px 0 10px}
+.bar i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;transition:transform .6s;background:linear-gradient(90deg,#ff9ac6,var(--gold))}
+.log{font-size:14px;min-height:22px;color:var(--mute)}
+.cert{margin-top:14px;padding:16px;text-align:left;border-radius:20px;border:1px solid rgba(255,217,138,.55);background:linear-gradient(160deg,rgba(255,217,138,.14),rgba(255,255,255,.04))}
+.cert b{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:var(--gold)}
+.cert ul{margin:8px 0 0;padding-left:20px;color:var(--mute);font-size:14px;line-height:1.8}
+.sig{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:24px;color:var(--gold);text-align:right;margin-top:10px}
+.tiny{font-size:12px;color:var(--mute);margin-top:16px;letter-spacing:.3px}
+#mute{position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:20;width:44px;height:44px;padding:0;font-size:20px;background:rgba(30,16,70,.6);border:1px solid var(--edge)}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+.toasts{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:30;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+.adv{display:flex;align-items:center;gap:12px;width:min(340px,92vw);padding:10px 14px;background:#1d1d1d;border:3px solid #3d3d3d;box-shadow:0 0 0 2px #000,0 8px 24px rgba(0,0,0,.6);font-family:"Press Start 2P",monospace;transform:translate3d(0,-170%,0);transition:transform .6s cubic-bezier(.2,.9,.3,1.1)}
+.adv.in{transform:translate3d(0,0,0)}
+.adv .ic{width:46px;height:46px;flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;background:#8b8b8b;border:3px solid #fff;border-right-color:#555;border-bottom-color:#555}
+.adv .ic img{width:32px;height:28px;image-rendering:pixelated}
+.adv .t{font-size:9px;line-height:1.5;color:#ffff55;margin-bottom:4px}
+.adv .n{font-size:9px;line-height:1.5;color:#fff}
+.adv.ch .t{color:#c35cff}
+</style>
+</head>
+<body>
+<div class="scene">
+  <div class="glow"></div>
+  <div id="stars"></div>
+  <div class="cm"></div><div class="cm b"></div>
+  <svg class="land" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 200V120L40 92L80 116L130 70L180 110L230 80L290 120L340 96L400 126V200Z" fill="#3a2670" opacity=".75"/>
+    <path d="M0 200V150L50 126L110 156L170 130L240 160L310 136L400 160V200Z" fill="#1d1148"/>
+    <path d="M0 200V182L60 174L140 186L220 176L300 187L400 177V200Z" fill="#0c0626"/>
+    <g fill="#ffd27a"><rect x="62" y="184" width="2" height="2"/><rect x="74" y="187" width="2" height="2"/><rect x="96" y="185" width="2" height="2"/><rect x="150" y="190" width="2" height="2"/><rect x="164" y="188" width="2" height="2"/><rect x="212" y="184" width="2" height="2"/><rect x="236" y="187" width="2" height="2"/><rect x="262" y="189" width="2" height="2"/><rect x="318" y="186" width="2" height="2"/><rect x="334" y="184" width="2" height="2"/></g>
+  </svg>
+</div>
+<canvas id="c"></canvas>
+<button id="mute" class="hide" aria-label="Toggle music">🔊</button>
+<div class="toasts" id="toasts"></div>
+<div class="card" id="card">
+
+  <section id="s1" class="sec">
+    <div class="emo">📜</div>
+    <h1>Official Notice</h1>
+    <p>Dear <b>Hifza</b>, you have received a confidential message. Please read it carefully, preferably with headphones on and a smile on your face. 🎧</p>
+    <button class="go" id="open">Open message ✉️</button>
+    <div class="tiny">Sound on for the full experience</div>
+  </section>
+
+  <section id="s2" class="sec hide">
+    <div class="emo">🔬</div>
+    <h2>Running Compatibility Scan</h2>
+    <div class="bar"><i id="fill"></i></div>
+    <div class="log" id="log">Initializing…</div>
+  </section>
+
+  <section id="s3" class="sec hide">
+    <div class="emo" id="emo">🥺</div>
+    <h1>Hifza, will you be mine?</h1>
+    <p id="msg">My favorite person, my late-night call partner and my partner in crime. Choose wisely. 💍</p>
+    <div class="btns" id="btns">
+      <button id="yes">Yes 💖</button>
+      <button id="no">No 💔</button>
+    </div>
+    <div class="tiny">Signed, Nishank 😎 ✨</div>
+  </section>
+
+  <section id="s4" class="sec hide">
+    <div class="emo">🎉</div>
+    <h2>She said YES!!!</h2>
+    <p>Breaking news: Nishank is officially the happiest human on Earth.</p>
+    <div class="cert">
+      <b>Official Agreement</b>
+      <ul>
+        <li>Late-night calls: falling asleep first is strictly prohibited 🌙</li>
+        <li>The last message always belongs to you 💬</li>
+        <li>“Just five more minutes” on calls is a legal demand 📞</li>
+        <li>Return policy: none. No refunds, no exchanges 😌</li>
+      </ul>
+      <div class="sig">Nishank &amp; Hifza ❤️</div>
+    </div>
+    <div class="tiny">Now screenshot this and send it to Nishank 😂</div>
+  </section>
+
+</div>
+<script>
+(function(){
+"use strict";
+var $=function(i){return document.getElementById(i)};
+
+/* stars (static, a few twinkle) */
+(function(){var f=document.createDocumentFragment(),i,e,z;for(i=0;i<60;i++){e=document.createElement('div');z=1+Math.random()*2;e.className='st'+(i%5===0?' tw':'');e.style.cssText='left:'+(Math.random()*100)+'%;top:'+(Math.random()*68)+'%;width:'+z+'px;height:'+z+'px;opacity:'+(.45+Math.random()*.55);if(i%5===0){e.style.animationDelay=(-Math.random()*3)+'s';}f.appendChild(e);}$('stars').appendChild(f);})();
+
+function show(id){['s1','s2','s3','s4'].forEach(function(x){$(x).classList.add('hide')});var e=$(id);e.classList.remove('hide');e.style.animation='none';void e.offsetWidth;e.style.animation='';}
+
+/* music: original dreamy piano-style loop */
+var ac=null,master=null,muted=false,step=0;
+var chords=[[174.61,220,261.63,329.63],[196,246.94,293.66,392],[164.81,196,246.94,293.66],[220,261.63,329.63,392]];
+var pat=[0,1,2,3,2,1,2,1];
+function tone(f,t,d,type,g,dest){var o=ac.createOscillator(),v=ac.createGain();o.type=type;o.frequency.value=f;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.02);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v);v.connect(dest||master);o.start(t);o.stop(t+d+.05);}
+function startMusic(){
+  try{
+    var AC=window.AudioContext||window.webkitAudioContext;if(!AC){return;}
+    ac=new AC();master=ac.createGain();master.gain.value=.5;
+    var dl=ac.createDelay(1),fb=ac.createGain(),wet=ac.createGain();dl.delayTime.value=.42;fb.gain.value=.4;wet.gain.value=.45;
+    master.connect(ac.destination);master.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);wet.connect(ac.destination);
+    if(ac.state==='suspended'){ac.resume();}
+    setInterval(function(){
+      if(muted||!ac||document.hidden){return;}
+      var t=ac.currentTime+.05,bar=Math.floor(step/8)%4,k=step%8,ch=chords[bar];
+      tone(ch[pat[k]],t,1.4,'triangle',.16);
+      if(k===0){tone(ch[0]/2,t,3,'sine',.22);tone(ch[3]*2,t+.16,2,'sine',.07);}
+      if(k===4&&bar%2===1){tone(ch[2]*2,t,1.6,'sine',.09);}
+      step++;
+    },330);
+    $('mute').classList.remove('hide');
+  }catch(e){}
+}
+$('mute').onclick=function(){muted=!muted;this.textContent=muted?'🔇':'🔊';if(master){master.gain.value=muted?0:.5;}};
+function fx(notes,type,gap,g){if(!ac||muted){return;}try{var t=ac.currentTime+.02;notes.forEach(function(f,i){tone(f,t+i*gap,.35,type,g,ac.destination);});}catch(e){}}
+
+/* flow */
+$('open').onclick=function(){startMusic();show('s2');scan();};
+function scan(){
+  var st=[['Comparing meme tastes…',.2],['Checking who falls asleep first on calls…',.4],['Measuring level of cuteness… error: off the charts',.65],['Verifying Nishank is a good catch…',.85],['Result: 100% match (suspiciously perfect)',1]],i=0;
+  (function nx(){if(i>=st.length){setTimeout(function(){show('s3')},900);return;}$('log').textContent=st[i][0];$('fill').style.transform='scaleX('+st[i][1]+')';i++;setTimeout(nx,1100);})();
+}
+
+var yes=$('yes'),no=$('no'),msg=$('msg'),emo=$('emo'),card=$('card'),btns=$('btns');
+var lines=["Whoa, the button ran away! 😂","Catch me if you can 😏","Hifza, think again 🥺","I’ll send you the best memes daily, just say yes 😂","I’ll never fall asleep on our calls again 📞","Don’t break my heart, please 😭","Look how big YES has become 👀","Only one real option left now 😎"];
+var faces=["😅","😏","🥺","😭","🥹","😤","🤨","😎"];
+var n=0;
+function buzz(){try{if(navigator.vibrate){navigator.vibrate([140,60,140,60,260]);}}catch(e){}card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');fx([220,165],'square',.09,.05);}
+function dodge(e){
+  if(e&&e.cancelable){e.preventDefault();}
+  if(n>=8){return;}
+  buzz();
+  if(no.parentNode!==document.body){document.body.appendChild(no);}
+  no.classList.add('run');
+  var w=window.innerWidth-no.offsetWidth-16,h=window.innerHeight-no.offsetHeight-16;
+  no.style.left=Math.max(8,Math.random()*w)+'px';no.style.top=Math.max(8,Math.random()*h)+'px';
+  msg.textContent=lines[n];emo.textContent=faces[n];n++;
+  yes.style.transform='scale('+Math.min(1+n*.2,2.5)+')';yes.style.margin=(n*6)+'px';
+  if(n>=8){no.classList.remove('run');no.style.left='';no.style.top='';btns.appendChild(no);no.textContent='Okay, Yes 😳';no.style.background='linear-gradient(135deg,#ff4f93,#ff7a4d)';}
+}
+no.addEventListener('mouseenter',function(e){if(n<8){dodge(e);}});
+no.addEventListener('touchstart',function(e){if(n<8){dodge(e);}},{passive:false});
+no.addEventListener('click',function(e){if(n<8){dodge(e);}else{accept();}});
+yes.addEventListener('click',accept);
+
+/* minecraft pixel heart */
+var HEART=['.ooo.ooo.','orrrorrro','orwrrrrro','orrrrrrro','.orrrrro.','..orrro..','...oro...','....o....'];
+var COL={o:'#3b0508',r:'#e32222',w:'#ff9d9d'};
+function pixHeart(){var c=document.createElement('canvas');c.width=9;c.height=8;var x=c.getContext('2d');for(var r=0;r<8;r++){for(var q=0;q<9;q++){var ch=HEART[r].charAt(q);if(ch!=='.'){x.fillStyle=COL[ch];x.fillRect(q,r,1,1);}}}return c;}
+var PH=pixHeart();
+function phURL(){try{var c=document.createElement('canvas');c.width=36;c.height=32;var x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(PH,0,0,36,32);return c.toDataURL();}catch(e){return '';}}
+
+/* advancement toasts */
+function toast(title,name,icon,cls,delay){
+  setTimeout(function(){
+    var d=document.createElement('div');d.className='adv '+(cls||'');
+    d.innerHTML='<div class="ic">'+icon+'</div><div><div class="t">'+title+'</div><div class="n">'+name+'</div></div>';
+    $('toasts').appendChild(d);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('in');});});
+    fx(cls?[523,659,784,1047,1319]:[392,523,659,784],'square',.11,.06);
+    setTimeout(function(){d.classList.remove('in');setTimeout(function(){if(d.parentNode){d.parentNode.removeChild(d);}},700);},5000);
+  },delay);
+}
+
+/* rose + heart rain: exactly 5 seconds, pre-rendered sprites */
+var rain=false;
+function emojiSprite(txt,size,dpr){var c=document.createElement('canvas'),s=Math.ceil(size*1.5);c.width=c.height=Math.ceil(s*dpr);var x=c.getContext('2d');x.scale(dpr,dpr);x.font=size+'px serif';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,s/2,s/2+size*.06);return {c:c,s:s};}
+function boom(){
+  if(rain){return;}rain=true;
+  var cv=$('c'),W=window.innerWidth,H=window.innerHeight,dpr=Math.min(window.devicePixelRatio||1,2);
+  cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  var x=cv.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
+  var sp=[emojiSprite('🌹',30,dpr),emojiSprite('❤️',28,dpr),emojiSprite('💖',28,dpr),emojiSprite('🌹',22,dpr)];
+  var ps=[],i,k;
+  for(i=0;i<44;i++){k=i%5;ps.push({x:Math.random()*W,y:-40,d:Math.random()*1200,vy:130+Math.random()*170,ph:Math.random()*6.28,sw:14+Math.random()*22,k:k,z:.8+Math.random()*.7});}
+  var t0=performance.now(),last=t0;
+  (function f(now){
+    var el=now-t0,dt=Math.min((now-last)/1000,.05);last=now;
+    if(el>=5000){x.clearRect(0,0,W,H);rain=false;return;}
+    x.clearRect(0,0,W,H);
+    x.globalAlpha=el>4200?Math.max(0,1-(el-4200)/800):1;
+    for(var j=0;j<ps.length;j++){
+      var p=ps[j];if(el<p.d){continue;}
+      p.y+=p.vy*dt;
+      var px=p.x+Math.sin(el/600+p.ph)*p.sw;
+      if(p.k===4){x.imageSmoothingEnabled=false;var w=27*p.z,h=24*p.z;x.drawImage(PH,px,p.y,w,h);}
+      else{x.imageSmoothingEnabled=true;var s=sp[p.k],sz=s.s*p.z;x.drawImage(s.c,px,p.y,sz,sz);}
+    }
+    requestAnimationFrame(f);
+  })(t0);
+}
+
+function accept(){
+  try{if(navigator.vibrate){navigator.vibrate([80,40,80,40,300]);}}catch(e){}
+  show('s4');boom();
+  var u=phURL();
+  toast('Advancement Made!','Love at First Chat',u?'<img alt="" src="'+u+'">':'❤️','',200);
+  toast('Challenge Complete!','She Said YES','🏆','ch',2600);
+  fx([880,1175,1568],'sine',.08,.07);
+}
+})();
+</script>
+</body>
+</html>
